@@ -1,1 +1,273 @@
+/* ==========================
+   KUBERNETES ARCHIVE
+   RETRO TERMINAL DESIGN
+========================== */
 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #080d09;
+    color: #b7d8b8;
+    font-family: "Courier New", Courier, monospace;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #24452b;
+    padding-bottom: 20px;
+}
+
+.logo {
+    color: #a5e6a8;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #e0a34a;
+}
+
+.status {
+    color: #e0a34a;
+    font-size: 12px;
+}
+
+/* HERO */
+
+.hero {
+    padding: 75px 0 55px;
+}
+
+.terminal-label {
+    color: #e0a34a;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #a5e6a8;
+    font-size: clamp(36px, 6vw, 65px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+    text-shadow: 0 0 12px #245d2b;
+}
+
+.description {
+    color: #a0b6a1;
+    max-width: 600px;
+    font-size: 16px;
+}
+
+.system-info {
+    color: #e0a34a;
+    font-size: 11px;
+    margin-top: 30px;
+}
+
+/* DIVIDER */
+
+.divider {
+    height: 1px;
+    background: #24452b;
+    margin-bottom: 35px;
+}
+
+/* MAIN LAYOUT */
+
+main {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 40px;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    border-right: 1px solid #24452b;
+    padding-right: 20px;
+}
+
+.navigation h3 {
+    color: #e0a34a;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.navigation a {
+    display: block;
+    color: #91b896;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 10px 0;
+    border-bottom: 1px solid #182c1c;
+}
+
+.navigation a:hover {
+    color: #e0a34a;
+    padding-left: 8px;
+}
+
+/* CONTENT */
+
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    color: #718b73;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.green {
+    color: #7ee787;
+}
+
+/* WELCOME BOX */
+
+.welcome-box {
+    border: 1px solid #315d38;
+    background: #0c160e;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #a5e6a8;
+    margin-bottom: 15px;
+}
+
+.welcome-box p {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.muted {
+    color: #718b73;
+}
+
+/* CATEGORY CARDS */
+
+.section-title {
+    color: #e0a34a;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: #0c160e;
+    border: 1px solid #24452b;
+    padding: 25px;
+    min-height: 175px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    border-color: #a5e6a8;
+    background: #112016;
+    transform: translateY(-3px);
+}
+
+.number {
+    color: #e0a34a;
+    font-size: 12px;
+}
+
+.card h3 {
+    color: #a5e6a8;
+    margin: 15px 0 10px;
+}
+
+.card p {
+    color: #91a993;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.card-status {
+    color: #e0a34a;
+    font-size: 10px;
+}
+
+/* NOTE */
+
+.note {
+    margin-top: 30px;
+    padding: 15px;
+    background: #0c160e;
+    border-left: 2px solid #e0a34a;
+    color: #91a993;
+    font-size: 12px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #24452b;
+    margin-top: 60px;
+    padding-top: 25px;
+    color: #718b73;
+    font-size: 11px;
+    text-align: center;
+}
+
+footer span {
+    color: #e0a34a;
+    display: inline-block;
+    margin-top: 8px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation {
+        border-right: none;
+        border-bottom: 1px solid #24452b;
+        padding-bottom: 20px;
+    }
+
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+}
